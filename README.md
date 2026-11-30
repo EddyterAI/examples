@@ -25,6 +25,7 @@ Code from the Eddyter video tutorials on YouTube.
 |---|---|---|
 | 1 | Add an AI rich text editor to Next.js | [`tutorials/01-nextjs-quickstart/`](./tutorials/01-nextjs-quickstart) |
 | 2 | Version history: save, preview and restore | [`tutorials/02-version-history/`](./tutorials/02-version-history) |
+| 5 | Save and load content | [`tutorials/05-save-and-load/`](./tutorials/05-save-and-load) |
 
 ## Quick start
 
